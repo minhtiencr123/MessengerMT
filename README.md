@@ -4,6 +4,10 @@
 
 [**Tải MessengerMT và xem lịch sử phiên bản**](../../releases)
 
+## Ẩn Chia sẻ ảnh tức thì trên Messenger
+
+MessengerMT có thể ẩn lối tắt, cụm ảnh và nút dấu cộng của **Chia sẻ ảnh tức thì** trong hộp thư. Tùy chọn này được bật mặc định. Bạn có thể bật hoặc tắt tại **Giao diện → Hộp thư và nhãn dán → Ẩn chia sẻ ảnh tức thì**.
+
 ## Tính năng nổi bật
 
 | Nhóm | Tính năng |
