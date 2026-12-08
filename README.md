@@ -1,6 +1,6 @@
 # MessengerMT
 
-MessengerMT là bản tùy biến Messenger cho Android. Bạn có thể **ẩn quảng cáo, gợi ý và mục Chia sẻ ảnh tức thì**, dùng các tùy chọn ẩn danh và tùy chỉnh giao diện theo nhu cầu.
+MessengerMT là bản tùy biến Messenger cho Android do TienDNM phát triển.
 
 [**Tải MessengerMT trên GitHub Releases**](https://github.com/minhtiencr123/MessengerMT/releases)
 
