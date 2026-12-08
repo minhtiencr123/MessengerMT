@@ -1,6 +1,6 @@
 # MessengerMT
 
-MessengerMT là bản tùy biến Messenger cho Android, với các tùy chọn ẩn danh, tùy chỉnh hộp thư và công cụ bổ sung cho tin nhắn, ảnh và video.
+MessengerMT là bản tùy biến Messenger cho Android. Bạn có thể **ẩn quảng cáo, gợi ý và mục Chia sẻ ảnh tức thì**, dùng các tùy chọn ẩn danh và tùy chỉnh giao diện theo nhu cầu.
 
 [**Tải MessengerMT trên GitHub Releases**](https://github.com/minhtiencr123/MessengerMT/releases)
 
@@ -12,9 +12,10 @@ MessengerMT ẩn lối tắt, cụm ảnh và nút dấu cộng của mục **Ch
 
 | Nhóm | Tùy chọn |
 | --- | --- |
+| **Quảng cáo và gợi ý** | Ẩn nội dung quảng bá trong hộp thư và đoạn chat, banner quảng cáo trong chat với doanh nghiệp, gợi ý kết nối và gợi ý nhóm cộng đồng. |
 | **Ẩn danh** | Ẩn đã xem tin nhắn, ẩn đã xem story của người khác, ẩn đang nhập và ẩn trạng thái online trên thiết bị đang dùng. |
 | **Tin nhắn** | Hẹn giờ gửi, trả lời tự động theo mẫu từ thông báo, định dạng chữ và chọn đoạn văn bản cần sao chép. |
-| **Giao diện và hộp thư** | Chọn chế độ sáng hoặc tối, đổi phông chữ và emoji, thêm hiệu ứng tên, sắp xếp thanh tab và ẩn lối tắt Meta AI, đề xuất hoặc một số nội dung quảng bá. |
+| **Giao diện và hộp thư** | Chọn chế độ sáng hoặc tối, đổi phông chữ và emoji, thêm hiệu ứng tên, sắp xếp thanh tab và ẩn lối tắt Meta AI. |
 | **Ảnh, video và âm thanh** | Gửi ảnh chất lượng cao, giữ chất lượng video MP4 tương thích, lưu tin thoại và dùng video có sẵn làm nguồn Camera ảo trong cuộc gọi. |
 | **Thông báo và dữ liệu** | Chọn thông báo nổi hoặc bong bóng Android, lưu tin và ảnh từ thông báo trên thiết bị, sao lưu và khôi phục cài đặt. |
 | **Liên kết** | Xóa các tham số theo dõi phổ biến khi mở liên kết web. |
