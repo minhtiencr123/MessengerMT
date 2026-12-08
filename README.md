@@ -25,7 +25,6 @@ MessengerMT ẩn lối tắt, cụm ảnh và nút dấu cộng của mục **Ch
 1. Trong danh sách chat, **nhấn giữ nút soạn tin mới** <img src="./compose.svg" width="20" height="20" alt="Biểu tượng bút trong ô vuông"> ở góc trên bên phải.
 2. Chọn nhóm tính năng hoặc tìm trong ô tìm kiếm của menu. Menu hỗ trợ tiếng Việt và tiếng Anh.
 
-Để xem phiên bản và thông tin tác giả, chạm liên tiếp **7 lần vào logo Messenger** ở góc trên bên trái danh sách chat.
 
 ## Cài đặt và cập nhật
 
